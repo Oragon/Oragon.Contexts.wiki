@@ -67,6 +67,10 @@ Inheritable cascading complex contexts abstraction.
 
 :grey_question: Isolation Levels
 
+:grey_question: Lazy Loading
+
+:grey_question: Eager Loading
+
 :grey_exclamation: NHConfigFileConnectionStringDiscoverer (to be removed) 
 
 ## Oragon.Contexts.FluentNHibernate
