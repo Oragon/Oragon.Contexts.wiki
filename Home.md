@@ -53,15 +53,15 @@ Inheritable cascading complex contexts abstraction.
 
 :heavy_check_mark: Write
 
-:grey_question: Linq
+:heavy_check_mark: Linq
 
-:grey_question: QueryOver
+:heavy_check_mark: QueryOver
 
 :grey_question: Caching
 
 :grey_question: NHibernateContractResolver
 
-:grey_question: Transactions
+:heavy_check_mark: Transactions
 
 :grey_question: Elevate To System Transactions If Required
 
@@ -77,7 +77,7 @@ Inheritable cascading complex contexts abstraction.
 
 :heavy_check_mark: SQL Server - **Windows**
 
-:grey_question: SQL Server - **Docker**
+:heavy_check_mark: SQL Server - **Docker**
 
 :grey_question: MySQL / MariaDB - **Windows**
 
@@ -91,10 +91,10 @@ Inheritable cascading complex contexts abstraction.
 
 :grey_question: Oracle - **Docker**
 
-:grey_question: 1 x N
+:heavy_check_mark: 1 x N
 
-:grey_question: N x 1
+:heavy_check_mark: N x 1
 
 :grey_question: 1 x 1
 
-:grey_question: N x N
+:heavy_check_mark: N x N
