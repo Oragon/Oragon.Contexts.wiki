@@ -47,7 +47,42 @@ Inheritable cascading complex contexts abstraction.
 
 ## Oragon.Contexts.NHibernate
 
+**Features**
+
+:heavy_check_mark: Read
+
+:heavy_check_mark: Write
+
+:grey_question: Linq
+
+:grey_question: QueryOver
+
+:grey_question: Caching
+
+:grey_question: NHibernateContractResolver
+
+:grey_question: Transactions
+
+:grey_question: Elevate To System Transactions If Required
+
+:grey_question: Isolation Levels
+
+:grey_exclamation: NHConfigFileConnectionStringDiscoverer (to be removed) 
+
 ## Oragon.Contexts.FluentNHibernate
 
+:heavy_check_mark: SQL Server - **Windows**
 
+:heavy_check_mark: SQL Server - **Docker**
 
+:grey_question: MySQL / MariaDB - **Windows**
+
+:grey_question: MySQL / MariaDB - **Docker**
+
+:grey_question: DB2 - **Windows**
+
+:grey_question: DB2 - **Docker**
+
+:grey_question: Oracle - **Windows**
+
+:grey_question: Oracle - **Docker**
