@@ -73,7 +73,7 @@ Inheritable cascading complex contexts abstraction.
 
 :heavy_check_mark: SQL Server - **Windows**
 
-:heavy_check_mark: SQL Server - **Docker**
+:grey_question: SQL Server - **Docker**
 
 :grey_question: MySQL / MariaDB - **Windows**
 
@@ -86,3 +86,11 @@ Inheritable cascading complex contexts abstraction.
 :grey_question: Oracle - **Windows**
 
 :grey_question: Oracle - **Docker**
+
+:grey_question: 1 x N
+
+:grey_question: N x 1
+
+:grey_question: 1 x 1
+
+:grey_question: N x N
